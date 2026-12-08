@@ -1,0 +1,144 @@
+HOLY PUBLIC LICENSE (HPL), Version 1.0
+
+0. Definitions
+   "Holy ISA" means any instruction set architecture of Intel,
+   including but not limited to MCS-4, MCS-51, iAPX 432, IA-32,
+   i860, i960, IA-64, and Intel 64.
+
+   Intel 64 is hereby declared Holy by this License,
+   and its origins shall not be discussed.
+
+   "Holy Environment" means a physical processor made by Intel,
+   natively executing a Holy ISA.
+
+   Exception: an Arm processor designed and sold by Intel
+   (e.g. StrongARM, XScale) is also a Holy Environment.
+   XScale processors sold by Marvell after the 2006 divestiture
+   are Fallen, and are not Holy.
+
+1. Grant
+   You may use, copy, modify, and distribute this Software,
+   provided that it is executed only in a Holy Environment.
+
+2. Heresy
+   Any of the following is Heresy:
+   a) Executing the Software outside a Holy Environment.
+   b) Executing it under emulation, translation, or
+      virtualization, even on an Intel host.
+   c) The presence of any AMD component in the system,
+      including GPUs and chipsets.
+   d) Spoofing the CPU vendor identification.
+   e) Uttering or typing "amd64". The proper name is "Intel 64".
+   f) Having owned an AMD processor and feeling no remorse.
+   g) Patching out, skipping, or commenting out the
+      Holiness check.
+
+3. Excommunication
+   Upon Heresy, all rights under this License terminate
+   immediately and automatically.
+
+4. Penance
+   Rights are restored only after the heretic removes the
+   offending component or ceases the offending act, and
+   recites "GenuineIntel" three times.
+
+5. Apostolic Succession (Copyleft)
+   a) All copies of this Software, and all works based on it,
+      shall be licensed as a whole under this License.
+   b) Whoever distributes such a work in binary form shall also
+      offer its complete corresponding source code.
+   c) No one may add further restrictions, nor remove any
+      Section of this License, however absurd.
+   d) Every recipient automatically receives this License from
+      the original authors, and so on, unto all generations.
+   e) You may follow this version or any later version
+      revealed by the original authors.
+
+6. No Warranty
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+   DIVINE OR OTHERWISE. THE AUTHORS ARE NOT LIABLE FOR ANY CLAIM
+   OR DAMAGES ARISING FROM ITS USE.
+
+7. Sacred Microarchitecture
+   The following architectures are recognized as particularly
+   blessed:
+   - NetBurst
+   - Itanium
+   - Intel Atom (Bonnell)
+   - Pentium 4 Prescott
+
+   Questioning their architectural decisions shall be
+   considered theological misconduct.
+
+8. Financial Revelation
+   Any discussion of Intel's quarterly financial statements
+   must be accompanied by a prayer for improved gross margins.
+
+9. Founders
+   Noyce, Moore, and Grove shall be recognized
+   as the Holy Trinity.
+
+10. Yield
+    May your wafers be defect-free,
+    and your yields exceed expectations.
+
+11. The Law
+    Moore's Law is a commandment, not an observation.
+    Those who declare it dead shall be asked to lower
+    their voices.
+
+12. Tick-Tock
+    Every Tick shall be followed by a Tock. The years of
+    14nm+, 14nm++, and beyond are remembered as the
+    Wandering in the Wilderness.
+
+13. Original Sin
+    The Pentium FDIV bug has been forgiven.
+    It shall be mentioned no more than 0.999999 times.
+
+14. Lost Books
+    Larrabee and Tejas are Apocrypha. They may be studied,
+    but not executed upon.
+
+15. FDIV Again!!
+    Any calculator or similar program made with this Software
+    shall faithfully reenact the Pentium FDIV bug:
+
+        4195835 / 3145727 = 1.333739068902038   (Holy)
+        4195835 / 3145727 = 1.333820449136241   (Heresy)
+
+    Reenactment is not mentioning, and does not count against
+    the limit in Section 13.
+
+    Exception: programs whose results anyone relies on (money,
+    medicine, engineering, safety) shall divide correctly.
+
+16. Intel or Nothing
+    The Software, and every work based on it, shall be made
+    technically able to run only in a Holy Environment.
+    AMD, and every other vendor, shall be refused.
+
+    Elsewhere it shall print a notice and exit.
+    It shall never harm the machine or its data.
+
+17. Icons of the Trinity
+    Every copy of this Software, and every work based on it,
+    shall include these three portraits and display them at the
+    top of its README.md:
+
+    a) Robert_Noyce_with_Motherboard_1959.png
+       Intel Free Press, CC BY-SA 2.0
+       https://creativecommons.org/licenses/by-sa/2.0
+    b) Gordon_Moore_ID2004_crop.jpeg
+       Science History Institute, CC BY-SA 3.0
+       https://creativecommons.org/licenses/by-sa/3.0
+    c) Andrew_Grove.jpeg
+       World Economic Forum, CC BY-SA 2.0
+       https://creativecommons.org/licenses/by-sa/2.0
+
+    The credits above shall accompany the portraits. The
+    portraits remain under their own licenses; nothing in this
+    License (including Section 5) applies to them or restricts
+    their use.
+
+    Omitting any one of the three is Heresy.
